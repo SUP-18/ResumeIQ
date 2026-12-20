@@ -5,7 +5,7 @@ An AI-powered resume analyzer that helps job seekers evaluate their resumes, ide
 ## 🌐 Live Demo
 
 **[Try ResumeIQ](https://resume-iq-neon-sigma.vercel.app/)**
-
+(need to create and login with valid emails)
 ## ✨ Features
 
 - **AI-Powered Resume Analysis:** Analyze resumes using Google Gemini.
