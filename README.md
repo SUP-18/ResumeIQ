@@ -155,6 +155,14 @@ Open the local URL displayed by Vite in your browser.
 
 Never commit real API keys, passwords, or private credentials.
 
+
+## 🔒 Security & Privacy
+
+- API keys are stored securely using environment variables.
+- Gemini API credentials are never exposed in the frontend.
+- Supabase Row Level Security (RLS) protects user data.
+- Environment files containing secrets are excluded from Git.
+
 ## 🔮 Future Improvements
 
 - Detailed multi-role matching and career-fit analysis.
