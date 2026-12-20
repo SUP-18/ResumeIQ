@@ -44,6 +44,12 @@ An AI-powered resume analyzer that helps job seekers evaluate their resumes, ide
 - Vercel – Frontend
 - Render – Backend
 
+## 📡 API Documentation
+
+The backend provides interactive API documentation through Swagger UI.
+
+[Explore API Documentation](https://resumeiq-backend-1f2l.onrender.com/docs)
+
 ## 🏗️ How It Works
 
 1. Users upload their resumes through the frontend.
