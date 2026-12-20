@@ -131,6 +131,14 @@ npm run dev
 
 Open the local URL displayed by Vite in your browser.
 
+
+## 🧪 Testing
+
+- Backend tests using Pytest.
+- Frontend production build verification.
+- Resume upload and AI analysis testing.
+- Authentication and database persistence testing.
+
 ## 🔐 Environment Variables
 
 **Frontend (`.env`)**
