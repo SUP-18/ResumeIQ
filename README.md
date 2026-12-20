@@ -207,6 +207,20 @@ Never commit real API keys, passwords, or private credentials.
 - Advanced job description matching.
 - Downloadable PDF resume analysis reports.
 
+
+## 🙏 Acknowledgements
+
+Built with the help of these amazing technologies and platforms:
+
+- [React](https://react.dev/)
+- [Vite](https://vite.dev/)
+- [FastAPI](https://fastapi.tiangolo.com/)
+- [Google Gemini](https://ai.google.dev/)
+- [Supabase](https://supabase.com/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Vercel](https://vercel.com/)
+- [Render](https://render.com/)
+
 ## 👩‍💻 Author
 
 **Supraja Raj**
