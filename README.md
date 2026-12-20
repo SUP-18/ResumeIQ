@@ -59,6 +59,34 @@ The backend provides interactive API documentation through Swagger UI.
 5. Results are displayed in the dashboard.
 6. Supabase stores user profiles and resume analysis history.
 
+## 🏗️ Project Architecture
+
+ResumeIQ follows a full-stack architecture connecting the frontend, backend, AI service, and database.
+
+```text
+             User
+              |
+              v
+       React + Vite
+         Frontend
+              |
+              v
+        FastAPI Backend
+              |
+       +------+------+
+       |             |
+       v             v
+  Google Gemini   Resume Parser
+    AI Analysis   (PDF / DOCX)
+       |
+       v
+  Structured Analysis
+       |
+       v
+   Supabase Database
+  (Authentication & History)
+```
+
 ## 📁 Project Structure
 
 ```text
