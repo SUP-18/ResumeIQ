@@ -18,6 +18,15 @@ An AI-powered resume analyzer that helps job seekers evaluate their resumes, ide
 - **Analysis History:** Save and revisit previous resume analyses.
 - **User Profile:** Manage your account information.
 
+## 📄 Supported File Formats
+
+ResumeIQ currently supports:
+
+- **PDF (.pdf)**
+- **Microsoft Word (.docx)**
+
+Maximum upload size: 
+
 ## 🛠️ Tech Stack
 
 ### Frontend
