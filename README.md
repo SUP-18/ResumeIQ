@@ -1,16 +1,157 @@
-# React + Vite
+# ResumeIQ – AI Resume Analyzer
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An AI-powered resume analyzer that helps job seekers evaluate their resumes, identify skill gaps, and improve their job readiness with intelligent feedback powered by Google Gemini.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**[Try ResumeIQ]()**
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **AI-Powered Resume Analysis:** Analyze resumes using Google Gemini.
+- **Resume Upload:** Supports PDF and DOCX formats.
+- **Resume Scoring:** Evaluate resumes with structured feedback and scores.
+- **Skills Analysis:** Identify technical skills, soft skills, and missing skills.
+- **Improvement Suggestions:** Receive actionable recommendations to improve your resume.
+- **Job Description Matching:** Compare your resume against a job description and identify matching and missing skills.
+- **User Authentication:** Secure signup, login, logout, and password recovery.
+- **Analysis History:** Save and revisit previous resume analyses.
+- **User Profile:** Manage your account information.
 
-## Expanding the Oxlint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Frontend
+- React 19
+- Vite
+- JavaScript
+- Tailwind CSS
+- Recharts
+- Lucide React
+
+### Backend
+- Python
+- FastAPI
+- PyMuPDF
+- python-docx
+
+### AI Integration
+- Google Gemini API
+
+### Database & Authentication
+- Supabase
+
+### Deployment
+- Vercel – Frontend
+- Render – Backend
+
+## 🏗️ How It Works
+
+1. Users upload their resumes through the frontend.
+2. The resume is sent to the FastAPI backend.
+3. The backend extracts text from the uploaded document.
+4. Google Gemini analyzes the resume and generates structured feedback.
+5. Results are displayed in the dashboard.
+6. Supabase stores user profiles and resume analysis history.
+
+## 📁 Project Structure
+
+```text
+ResumeIQ/
+├── backend/
+│   ├── app/
+│   │   ├── routes/
+│   │   ├── services/
+│   │   └── main.py
+│   └── requirements.txt
+├── src/
+│   ├── components/
+│   ├── pages/
+│   └── services/
+├── supabase/
+│   └── migrations/
+├── public/
+├── .env.example
+├── package.json
+└── README.md
+```
+
+## 🚀 Local Setup
+
+### Prerequisites
+- Node.js and npm
+- Python
+- Supabase account
+- Google Gemini API key
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/SUP-18/ResumeIQ.git
+cd ResumeIQ
+```
+
+### 2. Install frontend dependencies
+
+```bash
+npm install
+```
+
+Configure the root `.env` file using `.env.example`.
+
+### 3. Set up the backend
+
+```bash
+cd backend
+pip install -r requirements.txt
+```
+
+Configure `backend/.env` using `backend/.env.example`.
+
+### 4. Run the backend
+
+From the project root:
+
+```bash
+uvicorn app.main:app --app-dir backend --reload
+```
+
+### 5. Run the frontend
+
+In another terminal, from the project root:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed by Vite in your browser.
+
+## 🔐 Environment Variables
+
+**Frontend (`.env`)**
+
+- `VITE_API_BASE_URL`
+- `VITE_SUPABASE_URL`
+- `VITE_SUPABASE_ANON_KEY`
+
+**Backend (`backend/.env`)**
+
+- `GEMINI_API_KEY`
+- `GEMINI_MODEL`
+- `GEMINI_TIMEOUT_SECONDS`
+
+Never commit real API keys, passwords, or private credentials.
+
+## 🔮 Future Improvements
+
+- Detailed multi-role matching and career-fit analysis.
+- Personalized AI-powered career roadmaps.
+- Advanced job description matching.
+- Downloadable PDF resume analysis reports.
+
+## 👩‍💻 Author
+
+**Supraja Raj**
+
+- GitHub: [SUP-18](https://github.com/SUP-18)
+
+---
