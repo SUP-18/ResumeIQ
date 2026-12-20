@@ -4,7 +4,7 @@ An AI-powered resume analyzer that helps job seekers evaluate their resumes, ide
 
 ## 🌐 Live Demo
 
-**[Try ResumeIQ]()**
+**[Try ResumeIQ](https://resume-iq-neon-sigma.vercel.app/)**
 
 ## ✨ Features
 
