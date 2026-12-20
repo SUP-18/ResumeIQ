@@ -25,7 +25,7 @@ ResumeIQ currently supports:
 - **PDF (.pdf)**
 - **Microsoft Word (.docx)**
 
-Maximum upload size: 
+Maximum upload size: 5 MB per resume.
 
 ## 🛠️ Tech Stack
 
