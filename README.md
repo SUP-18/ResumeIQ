@@ -190,7 +190,7 @@ Open the local URL displayed by Vite in your browser.
 - `GEMINI_MODEL`
 - `GEMINI_TIMEOUT_SECONDS`
 
-Never commit real API keys, passwords, or private credentials.
+Never commit real API keys, passwords, or private credentials
 
 
 ## 🔒 Security & Privacy
